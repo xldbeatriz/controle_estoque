@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Comparação de Anúncios x Estoque</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Comparação de Anúncios e Estoque</h1>
+
+  <div class="container">
+    <!-- Coluna Anúncios -->
+    <div class="coluna">
+      <h2>Anúncios Ativos</h2>
+      <textarea id="anuncios" placeholder="Digite aqui os anúncios (um por linha)..."></textarea>
+    </div>
+
+    <!-- Coluna Estoque -->
+    <div class="coluna">
+      <h2>Estoque</h2>
+      <textarea id="estoque" placeholder="Digite aqui os produtos em estoque (um por linha)..."></textarea>
+    </div>
+
+    <!-- Coluna Diferenças -->
+    <div class="coluna">
+      <h2>Diferenças</h2>
+      <button onclick="comparar()">Comparar</button>
+      <div id="resumo"></div>
+      <ul id="resultado"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
